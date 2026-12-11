@@ -6,7 +6,7 @@ Our three projects for Advanced Computer Systems:
 2. **Cache and memory profiling**: latency and bandwidth at each level of the memory hierarchy, and what happens under load.
 3. **SSD profiling**: how block size, read/write mix and queue depth affect throughput and latency.
 
-**Track B research project:** [track-b-page-migration/](track-b-page-migration/README.md) studies when moving pages between fast local DRAM and slower CXL-style memory pays off, using a simulator we wrote. Its README explains the whole project.
+**Track B research project:** now in its own repository, [OrangeTangy/track-b-page-migration](https://github.com/OrangeTangy/track-b-page-migration). It studies when moving pages between fast local DRAM and slower CXL-style memory pays off, using a simulator we wrote. Its README explains the whole project.
 
 **Start with [REPORT.md](REPORT.md)**. It has the method, the main findings for each project and how to reproduce everything. [docs/OCTOBER-AUDIT.md](docs/OCTOBER-AUDIT.md) maps each rubric item to where it is covered, and [docs/AI-USE.md](docs/AI-USE.md) describes how AI tools were used.
 
@@ -27,7 +27,6 @@ project-1-simd/        SIMD kernels, build/run scripts, Intel results, timer-ove
 project-2-memory/      memory benchmark, run scripts, Intel results, counter capture script
 project-3-ssd/         fio runner and configs, Intel results
 sessions/ryzen-20261014/  Ryzen data, figures and reports
-track-b-page-migration/   Track B project: page-migration simulator, data, figures, report
 ```
 
 Each results folder keeps the raw data (JSON / JSON Lines / fio output), the processed summaries, the figures and the scripts that made them.

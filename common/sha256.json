@@ -53,8 +53,6 @@
   "project-2-memory/README.md": "5578947996d880fe0267ab0a02fc9edb6d88b685bd120bdf073abb1425de4554",
   "project-3-ssd/README.md": "fb16ddedaea887a450815a304b565eac0aeab1b7e6fbba59debde3c3a19b020a",
   "project-3-ssd/RESULTS.md": "a3282d6366e907ed68d8ecd54ae47127c0b46791e972e629a912e3fe8e5573cb",
-  "track-b-page-migration/AI-USE.md": "71631411e5b09f228f1e177927d3c39b2d8afcd616464f4bda993c6200eff56b",
-  "track-b-page-migration/README.md": "dc8b9754d08d21535954951669a588f52fffaf023f89e2ec2eb46b6257df8213",
   "common/current-host/capture-attempt.txt": "d673976017cbf87e6eeb0bde9f8fabaa5bd5527f034cd2506512cdadb0d907f0",
   "common/current-host/capture-compatible-attempt.txt": "854f9a2cbeb8a1c6a8b0e272232423cd344602a651920d73a0220af07f992a92",
   "common/current-host/counters-cache.wprp": "a5a50d179b21c2c91b4715a6c8d08a3412b29632b279777f0968ebf1fa035a01",
@@ -1025,18 +1023,5 @@
   "sessions/ryzen-20261014/ssd-thermal/logs/thermal_clat.1.log": "e1135e82b6cb335281dd2bfa6ab2350f7879ddae5f7f0e53f19c5c4b5dc39d87",
   "sessions/ryzen-20261014/ssd-thermal/logs/thermal_lat.1.log": "1cfc869feca2533b3cc72811e905435cdb8c39e8b41a3a3d10c4ec77d7787597",
   "sessions/ryzen-20261014/ssd-thermal/logs/thermal_slat.1.log": "dd83ec02eb11fd9dd849efc69a3905e7dace9147905ac631f9d2c3db07c76069",
-  "sessions/ryzen-20261014/ssd-thermal/raw/thermal-write.json": "092c9cbfcd4dbd68f1c878e8d63b8142255fe43b1e87fe041567b147d0afb2ad",
-  "track-b-page-migration/data/raw.jsonl": "b0a3c776511e879822549f8e1bf12e726472834c4bb826fac05dc58f240abb31",
-  "track-b-page-migration/figures/main-throughput.svg": "fa62c80e76280921a10c2bb290b04a5e03e1533c5f159949a7713b463bf31233",
-  "track-b-page-migration/figures/sweep-lat_remote.svg": "9447c36430fe5cbb735e646e032a0519902fa76f2dd57617ae03c1a22d34c2d2",
-  "track-b-page-migration/figures/sweep-local_frac.svg": "0bbbff977a8b897bc7d5c791b85de90588388028d3a143a5437e76412a7c28f2",
-  "track-b-page-migration/figures/sweep-mig_gbs.svg": "b96de46c320225c273a179fe052ee3a865818f39a584fe700680487a8df37a8b",
-  "track-b-page-migration/figures/sweep-mig_overhead.svg": "94db2feac6b1c4d39263063659c499d9b2a93a1e88719c4e5fcecea2db27c63c",
-  "track-b-page-migration/figures/sweep-page_kib.svg": "6f395cfac5e27e9d2539d47e3b02ba3a86782b85c1a2b9886c4d2cb879c1a235",
-  "track-b-page-migration/figures/sweep-phase_len.svg": "99a9df2f533821c02c15424b1cd51f4a6b7b9fdf02dbd2775ecde3bb61a12085",
-  "track-b-page-migration/figures/tune-hysteresis.svg": "be80ff43a2f1137152be22aa026320be8366c2c2b3b9e7e830b3d54ba0ec2651",
-  "track-b-page-migration/figures/tune-threshold.svg": "5d5a373c2397d93b1ab31abeaebe26a90b210b0432746272e7fd867b95cb5ad4",
-  "track-b-page-migration/results/RESULTS.md": "f5758e2e4066fb7087a700be53b51401d5773c2de79215f8077ba1ea47df7362",
-  "track-b-page-migration/scripts/run.py": "421ab7a821b9d17ceb86bb6464c27fa6375c833293be223f6146ea0084f96422",
-  "track-b-page-migration/src/pagesim.c": "36e1fb8388c73431138d03f89fd32e8e99f1be66cd56284d7c010ae0bcd2ff7f"
+  "sessions/ryzen-20261014/ssd-thermal/raw/thermal-write.json": "092c9cbfcd4dbd68f1c878e8d63b8142255fe43b1e87fe041567b147d0afb2ad"
 }
